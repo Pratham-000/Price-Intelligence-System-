@@ -1,0 +1,7 @@
+scrapy
+selenium
+pandas
+numpy
+scikit-learn
+openpyxl
+mysql-connector-python
